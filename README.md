@@ -112,7 +112,7 @@ Open `http://127.0.0.1:5173/loafline/`. Use **Open a sample proof**, move throug
 It runs, without skips:
 
 - Rust format; warning-denied all-target/all-feature Clippy; all-feature tests; release build; warning-free docs; locked package; first-party unsafe scan; RustSec.
-- Frozen npm install; strict typecheck; lint; component tests; Rust/TypeScript contract drift; production Rust/WASM + frontend build; production dependency audit.
+- Frozen npm install; Rust/WASM binding generation; strict typecheck; lint; component tests; Rust/TypeScript contract drift; reproducible production Rust/WASM + frontend rebuild; production dependency audit.
 - XML validation for all four animated explainers.
 - Eight production Playwright journeys: happy path, adversarial accepted-state preservation, restart/restore, and missing-ONNX-runtime recovery on desktop and mobile, with console/page-error assertions and mobile overflow check.
 - Reproducible language inventory and bounded SHA-256 evidence logs under `.evidence/` (or `$LOAFLINE_EVIDENCE_DIR`).

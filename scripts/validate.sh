@@ -28,6 +28,7 @@ else
 fi
 run rustsec cargo audit --deny warnings
 run frontend-install npm ci
+run wasm-bindings npm run build:wasm
 run frontend-typecheck npm run typecheck
 run frontend-lint npm run lint
 run frontend-test npm test

@@ -20,6 +20,7 @@ Findings:
 2. **Resolved — test-runner isolation:** generated Cargo package contents could be rediscovered by ESLint/Vitest. Tooling now explicitly excludes build output, and Vitest includes only first-party unit tests.
 3. **Resolved — runtime failure evidence:** the deliberately aborted ONNX request creates one expected browser console network error. The failure journey now asserts that exact error rather than falsely claiming silence, while every normal journey still requires an empty console/page-error list.
 4. **Open for the test-writer phase:** Rust proves malformed input and bad residual rejection, but there is not yet a direct assertion that a valid out-of-support session returns `ABSTAINED` while preserving its observations.
+5. **Resolved after first hosted run — fresh-checkout order:** the first exact-SHA stable job exposed that local ignored WASM bindings could mask a clean runner: typecheck ran before `pkg/loafline.js` existed. The fixed command now generates bindings immediately after `npm ci`, before TypeScript validation; the later production build still regenerates and bundles them.
 
 Review verdict: implementation is ready for test-writer hardening after finding 4, followed by the fixed full validation command. Publication remains blocked until that command passes on a clean candidate SHA.
 
