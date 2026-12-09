@@ -1,0 +1,7 @@
+/target/
+/node_modules/
+/dist/
+/.evidence/
+/test-results/
+/evidence/playwright-report/
+/.DS_Store

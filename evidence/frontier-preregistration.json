@@ -1,0 +1,11 @@
+{
+  "registered_before_held_out_evaluation": true,
+  "mechanism": "empirical proofing baseline plus fixed linear residual with affine sensor alignment, DTW support distance, and split-conformal radius",
+  "calibration_seeds": "0..11",
+  "held_out_seeds": "100..123",
+  "primary_metric": "RMSE improvement versus baseline-only on supported held-out fixtures",
+  "minimum_rmse_improvement": 0.25,
+  "maximum_abstention_rate": 0.30,
+  "failure_rule": "fail if either threshold is missed",
+  "non_claim": "authored synthetic fixtures do not establish real dough readiness, food safety, or generalization"
+}

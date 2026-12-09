@@ -1,0 +1,13 @@
+{
+  "held_out_fixtures": 24,
+  "supported_compared": 21,
+  "abstained": 3,
+  "baseline_rmse": 4.100234,
+  "candidate_rmse": 0.229088,
+  "rmse_improvement": 0.944128,
+  "abstention_rate": 0.125,
+  "minimum_rmse_improvement": 0.25,
+  "maximum_abstention_rate": 0.30,
+  "result": "PASS",
+  "non_claim": "authored synthetic fixtures only"
+}

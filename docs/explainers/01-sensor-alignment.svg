@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Sensor-space alignment</title>
+  <desc id="desc">Two differently oriented three-axis sensor spaces rotate into a shared calibrated frame before their readings are compared.</desc>
+  <rect width="960" height="360" rx="28" fill="#18140f"/>
+  <text x="48" y="62" fill="#dfff68" font-family="system-ui" font-size="18" font-weight="700">01 · ALIGN SENSOR SPACES</text>
+  <text x="48" y="100" fill="#f7efe2" font-family="system-ui" font-size="30" font-weight="700">Different instruments, one measured frame.</text>
+  <g transform="translate(220 225)" stroke="#e4753b" stroke-width="5" stroke-linecap="round">
+    <g><animateTransform attributeName="transform" type="rotate" values="-22;0;-22" dur="5s" repeatCount="indefinite"/>
+      <path d="M0 0 L105 -54"/><path d="M0 0 L-18 -95"/><path d="M0 0 L-92 30"/>
+      <circle r="13" fill="#e4753b" stroke="none"/>
+    </g>
+  </g>
+  <path d="M382 225 H562" stroke="#dfff68" stroke-width="3" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-44" dur="1.8s" repeatCount="indefinite"/></path>
+  <g transform="translate(730 225)" stroke="#f7efe2" stroke-width="5" stroke-linecap="round">
+    <path d="M0 0 L105 0"/><path d="M0 0 L0 -100"/><path d="M0 0 L-78 58"/><circle r="13" fill="#dfff68" stroke="none"><animate attributeName="r" values="10;16;10" dur="2.4s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="151" y="327" fill="#a99d8d" font-family="system-ui" font-size="16">incoming sensor</text>
+  <text x="663" y="327" fill="#a99d8d" font-family="system-ui" font-size="16">reference frame</text>
+</svg>

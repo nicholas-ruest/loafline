@@ -1,0 +1,36 @@
+{
+  "name": "loafline",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build:wasm": "wasm-pack build --target web --release --out-dir pkg",
+    "generate:model": "node scripts/generate-model.mjs",
+    "copy:ort": "node scripts/copy-ort.mjs",
+    "build": "npm run build:wasm && npm run generate:model && npm run copy:ort && vite build",
+    "dev": "npm run build:wasm && npm run generate:model && npm run copy:ort && vite",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "audit:prod": "npm audit --omit=dev --audit-level=high"
+  },
+  "dependencies": {
+    "@carbon/charts": "1.27.28",
+    "onnxruntime-web": "1.31.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.10.1",
+    "eslint": "9.39.1",
+    "globals": "16.5.0",
+    "jsdom": "27.2.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.48.0",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  }
+}

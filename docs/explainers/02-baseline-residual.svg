@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Baseline plus residual reconstruction</title>
+  <desc id="desc">An empirical proofing baseline stays visible while a smaller learned residual is added to reconstruct a bounded candidate curve.</desc>
+  <rect width="960" height="360" rx="28" fill="#f7eddd"/>
+  <text x="48" y="62" fill="#9c4b28" font-family="system-ui" font-size="18" font-weight="700">02 · KEEP THE BASELINE</text>
+  <text x="48" y="100" fill="#1a1510" font-family="system-ui" font-size="30" font-weight="700">The model explains only what the reference does not.</text>
+  <path d="M70 290 C220 286 265 252 350 214 S520 160 650 166 S806 126 890 112" fill="none" stroke="#967e69" stroke-width="5" stroke-dasharray="10 10"/>
+  <path d="M70 290 C220 286 265 246 350 198 S520 130 650 142 S806 90 890 72" fill="none" stroke="#e4753b" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+    <animate attributeName="stroke-dashoffset" values="1;0;0" keyTimes="0;.65;1" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <g stroke="#d04c25" stroke-width="3"><line x1="350" y1="214" x2="350" y2="198"><animate attributeName="y2" values="214;198;214" dur="3s" repeatCount="indefinite"/></line><line x1="650" y1="166" x2="650" y2="142"><animate attributeName="y2" values="166;142;166" dur="3s" begin=".4s" repeatCount="indefinite"/></line><line x1="890" y1="112" x2="890" y2="72"><animate attributeName="y2" values="112;72;112" dur="3s" begin=".8s" repeatCount="indefinite"/></line></g>
+  <text x="74" y="329" fill="#6f6255" font-family="system-ui" font-size="16">dotted = measured reference</text>
+  <text x="650" y="329" fill="#9c4b28" font-family="system-ui" font-size="16">solid = baseline + bounded residual</text>
+</svg>

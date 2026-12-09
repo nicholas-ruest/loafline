@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Support and abstention gate</title>
+  <desc id="desc">A session travels through alignment, temporal-distance, and flour-identity checks; supported evidence continues while unsupported evidence is visibly held.</desc>
+  <rect width="960" height="360" rx="28" fill="#18140f"/>
+  <text x="48" y="62" fill="#dfff68" font-family="system-ui" font-size="18" font-weight="700">03 · BOUND THE CLAIM</text>
+  <text x="48" y="100" fill="#f7efe2" font-family="system-ui" font-size="30" font-weight="700">Outside support, the observation stays. The inference stops.</text>
+  <path d="M90 230 H860" stroke="#534b40" stroke-width="10" stroke-linecap="round"/>
+  <g font-family="system-ui" font-size="14" text-anchor="middle"><g transform="translate(300 230)"><rect x="-72" y="-50" width="144" height="100" rx="18" fill="#2b241d" stroke="#9e8f7e"/><text y="5" fill="#f7efe2">ALIGNMENT</text></g><g transform="translate(520 230)"><rect x="-72" y="-50" width="144" height="100" rx="18" fill="#2b241d" stroke="#9e8f7e"/><text y="5" fill="#f7efe2">TEMPORAL</text></g><g transform="translate(740 230)"><rect x="-72" y="-50" width="144" height="100" rx="18" fill="#2b241d" stroke="#9e8f7e"/><text y="5" fill="#f7efe2">IDENTITY</text></g></g>
+  <circle cy="230" r="16" fill="#dfff68"><animate attributeName="cx" values="90;300;520;740;860;860;90" keyTimes="0;.2;.4;.6;.8;.9;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;1;1;0;0" keyTimes="0;.2;.4;.6;.8;.9;1" dur="6s" repeatCount="indefinite"/></circle>
+  <text x="90" y="302" fill="#a99d8d" font-family="system-ui" font-size="15" text-anchor="middle">session</text><text x="860" y="302" fill="#dfff68" font-family="system-ui" font-size="15" text-anchor="middle">supported</text>
+</svg>

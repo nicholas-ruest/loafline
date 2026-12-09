@@ -1,0 +1,42 @@
+[package]
+name = "loafline"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+license = "MIT"
+description = "Local-first proofing-session comparison lens for bakers"
+repository = "https://github.com/nicholas-ruest/loafline"
+readme = "README.md"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+console_error_panic_hook = "0.1.7"
+hex = "0.4.3"
+midstreamer-temporal-compare = "=0.2.3"
+rufield-core = "=0.1.0"
+serde = { version = "1.0.230", features = ["derive"] }
+sha2 = "0.10.9"
+sonic-rs = "=0.5.12"
+thiserror = "2.0.21"
+wasm-bindgen = "0.2.130"
+
+[dev-dependencies]
+approx = "0.5.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+unwrap_used = "deny"
+

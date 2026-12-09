@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Deterministic local replay receipt</title>
+  <desc id="desc">Versioned input, aligned state, admitted model output, and accepted visualization are linked into a local hash receipt that can be restored after restart.</desc>
+  <rect width="960" height="360" rx="28" fill="#f7eddd"/>
+  <text x="48" y="62" fill="#9c4b28" font-family="system-ui" font-size="18" font-weight="700">04 · RESTORE THE ACCEPTED STATE</text>
+  <text x="48" y="100" fill="#1a1510" font-family="system-ui" font-size="30" font-weight="700">A receipt binds what entered, ran, and rendered.</text>
+  <g font-family="system-ui" font-size="15" text-anchor="middle"><g transform="translate(140 220)"><circle r="58" fill="#e5d8c5"/><text y="5" fill="#1a1510">INPUT</text></g><g transform="translate(365 220)"><circle r="58" fill="#e5d8c5"/><text y="5" fill="#1a1510">RUST</text></g><g transform="translate(590 220)"><circle r="58" fill="#e5d8c5"/><text y="5" fill="#1a1510">MODEL</text></g><g transform="translate(815 220)"><circle r="58" fill="#dfff68"/><text y="5" fill="#1a1510">RECEIPT</text><circle r="66" fill="none" stroke="#9c4b28" stroke-width="3" stroke-dasharray="8 9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/></circle></g></g>
+  <g stroke="#9c4b28" stroke-width="4" stroke-linecap="round"><path d="M198 220 H307"/><path d="M423 220 H532"/><path d="M648 220 H757"/></g>
+  <circle cy="220" r="7" fill="#e4753b"><animate attributeName="cx" values="198;307;423;532;648;757" dur="4.5s" repeatCount="indefinite"/></circle>
+  <text x="480" y="326" fill="#6f6255" font-family="ui-monospace, monospace" font-size="14" text-anchor="middle">SHA-256 · schema v1 · localStorage restore · rejected input never replaces accepted state</text>
+</svg>
